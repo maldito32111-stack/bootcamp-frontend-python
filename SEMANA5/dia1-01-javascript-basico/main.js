@@ -1,0 +1,218 @@
+console.log("Hola javascript desde main.js");
+// comentario de una linea 
+/*comentarios
+de
+multiples
+lineas*/
+//algortmo
+
+//¿como llegar a mi casa?
+// 1. timar el bus
+// 2. pagar mi pasaje
+// 3. elijo mi asiento
+// 4. espero llegar a mi direccion
+// 5. me bajo del bus
+// 6. no dirijo a mi casa
+
+//¿como preparar ceviche?
+// 1. comprar pescado y limones
+// 2. limpiar el pescado
+// 3. cortar el pescado en trozos
+// 4. exprimir los limones
+// 5. cortar la cebolla en tiras
+// 6. mezclar el pescado con el jugo de limon
+// 7. agregar sal y pimienta al gusto
+// 8. mezclar todo y dejar reposar por 10 minutos
+
+
+// variables
+// sirve para guardar valores (numeros, nombres, estado, civil, fechas, etc)
+// crear una variable con let y const
+
+const nombre = "luis";
+const apellido = "huanca";
+const edad = 23;
+
+// edad = 24; // error porque edad es const
+
+let puntos = 0;
+console.log(puntos);
+
+puntos = 10;
+console.log(puntos);
+
+puntos = puntos + 5;
+console.log(puntos);
+// regla: simpre usa en const al principio y luego let cuando se requiera cambiar el valor de la variable
+
+// variables sin valores
+
+let contenido
+console.log(contenido); // undefined
+
+// como nombrasrlas: buenos nombres
+
+//reglas 
+//1 . simpre enpiezan con letras, _ o $
+const precio = 22.90
+const _subtotal = 199.90
+const $subtotal = 199.90
+// 2. No deben contener espacio ni guiones
+// const precio total = 222 // ❌
+// const precio-total = 222 // ❌
+// 3. No debemos usar palabras resevadas
+// const let = 999 // ❌
+// const const = 999 // ❌
+// const class = 999 // ❌
+// const void = '0aa'
+// 4. Sí distingue mayúsculas y minúsculas
+const miedad = 90;
+const Miedad = 80;
+
+// TIP: Por convención, los nombres de variables se escriben en camelCase (la primera palabra va en minúscula y las demás empeizan con máyuscula) Ejemplo: precioConDescuento o nombreCompleto
+
+// CONSEJO: Eviten poner nombres muy cortos que no expliquen para que sirve la variable
+const x = 3.1415  // PI
+const p = 34.78   // precioUnitario
+
+
+
+//const producto = "Bicicleta";
+//const precio = 500;
+//let stock = 10;
+//stock = stock - 3;
+
+//console.log(producto);
+//console.log(precio);
+//console.log(stock);
+
+//tipos de datos 
+//tipos de datos  primitivos
+// number de numeros 
+// ejemplos :123. 34.59; -g7
+
+console.log(20)
+console.log(typeof 20)
+console.log(123)
+console.log(typeof 123)
+console.log(34.59)
+console.log(typeof 34.59)
+console.log(-67)
+console.log(typeof -67)
+console.log(Number.MAX_SAFE_INTEGER)
+console.log(Number.MIN_SAFE_INTEGER) 
+
+// 2 string de cadenas de texto
+
+console.log("luis")
+console.log(typeof "luis")
+console.log("luis")
+console.log(typeof "luis")
+console.log('luis')
+console.log(typeof 'luis')
+
+// 3. boolean de verdadero o falso
+console.log(true)
+console.log(typeof true)
+console.log(false)
+console.log(typeof false)
+
+// 4. undefined de indefinido no tiene valor  y lo difine el motor de js
+let z // stoy declarando la variable z pero no le estoy asignando ningun valor
+console.log(z)
+
+//5. null intencionalmente esta vacio
+
+let miVariable = null
+console.log(miVariable)
+
+// 6. bigint de numeros enteros muy grandes
+const numeroGrande = 123456789012345670n;
+console.log(numeroGrande)
+
+// 7. symbol de identificadores unicos
+const id = Symbol("id");
+const otroid = Symbol("id");
+console.log(id === otroid) // false
+
+// cambiar el tipo de dato de una variable
+const cantidad = "3";
+const preciounitario = 20;
+
+console.log(cantidad + preciounitario) // 60
+console.log(cantidad + preciounitario) // 320
+console.log(Number(cantidad) + Number(preciounitario))
+console.log(Number(333))
+console.log(typeof Number(333))
+console.log(Number(42.5))
+console.log(Number(-42.5))
+console.log(Number("42 soles")) // NaN - not a number
+
+//operaciones matematicas
+
+console.log(10 + 5)
+console.log(10 - 5)
+console.log(10 * 5)
+console.log(10 / 5)
+console.log(10 % 3) // residuo
+console.log(10 ** 2) // exponente
+console.log(2 ** 4) // exponente
+console.log(Math.pow(2, 4)) // exponente
+
+// ejercicio
+
+let a = 10;
+let b = 5;
+ 
+let resultado = a % b;
+
+console.log(resultado);
+
+// Comprar : === y no ==
+
+//Para saber si dos valores son iguales y del mismo tipo de dato se usa ===
+
+// === (igualdad estricta) compara el valor y el tipo de dato
+// == (igualdad) compara solo el valor y no el tipo de dato
+
+console.log(5 === 5) // true
+console.log(5 === "5") // false
+
+console.log(5 == 5) // true
+console.log(5 == "5") // true
+
+const cadena = "jose";
+console.log(cadena === "jose") // true
+
+//ejerscio
+
+const nota1 = "14";
+const nota2 = "17";
+
+console.log((Number(nota1) + Number(nota2)) / 2)
+
+// ejesicio
+
+
+
+// consiciones if else
+
+ let numero = 4
+
+ if (true) {
+    console.log("se cumple la condicion")
+ }
+
+ if (numero % 2 === 0) {  // si es verdadero la condicon se aplica se ejecuta el bloqueo entre las llaves 
+    console.log("es par")
+ }
+
+ let nota = 11
+
+ if (nota >= 11) {
+    console.log("aprobado")
+ }  else {
+    console.log("desaprobado")
+ }
+
+    
