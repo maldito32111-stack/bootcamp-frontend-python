@@ -1,0 +1,27 @@
+:root {
+  /*colores primarios*/
+  --primer-color: hsl(233, 26%, 24%);
+  --segundo-color: hsl(136, 64%, 51%);
+  --tercero-color: hsl(192, 69%, 51%);
+
+  /*colores neutros*/
+
+  --Gray-600: hsl(233, 8%, 62%);
+  --Gray-100: hsl(220, 16%, 96%);
+  --Gray-50: hsl(0, 0%, 98%);
+  --White: hsl(0, 100%, 100%);
+
+  /*fuentes*/
+
+  --fuente-primaria: "Public Sans", sans-serif;
+  --font-size: 18px;
+  --font-weigth-regular: 300;
+  --font-weigth-semibold: 400; 
+  --font-weigth-bold: 700;
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
