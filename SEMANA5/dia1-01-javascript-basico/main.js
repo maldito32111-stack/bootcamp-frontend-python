@@ -215,4 +215,68 @@ console.log((Number(nota1) + Number(nota2)) / 2)
     console.log("desaprobado")
  }
 
+ let hero = 'Spiderman'
+
+if (hero === 'Batman') {
+  console.log('Hola soy Bruce')
+} else if (hero === 'Spiderman') {
+  console.log('Hola soy Peter')
+} else if (hero === 'Ironman') {
+  console.log('Hola soy Tony')
+} else {
+  console.log('No soy un heroe 🤪')
+}
+
+// TODO: Investiguen la estructura switch (mdn)
+
+// ESTRUCTURAS REPETITIVAS (for, while, do while)
+
+// for (Sirve para repetir una o varias instrucciones)
+
+// Ejercicio: imprimir en consola los números del 0 al 9
+
+// console.log(0)
+// console.log(1)
+// console.log(2)
+// console.log(3)
+// console.log(4)
+// console.log(5)
+// console.log(6)
+// console.log(7)
+// console.log(8)
+// console.log(9)
+
+console.log('FOR')
+
+for (let i = 0; i < 10; i++) { // i++ <> i = i + 1
+  console.log(i)
+}
+
+// while
+
+console.log('WHILE')
+
+let j = 0
+
+while (j < 10) {
+  console.log(j)
+
+  j++
+}
+
+// do while
+
+// TODO: investiguen la diferencia con while
+
+// EJERCICIOS
+
+// 1. Dado un número, mostrar "par y mayor a 10", "par y menor o igual a 10", "Impar"
+
+// 2. Dado un número entero, escribe un programa que:
+// - Muestre "fizzbuzz" si el número es divisible entre 3 y 5.
+// - Muestre "fizz" si el número es divisible solo entre 3.
+// - Muestre "buzz" si el número es divisible solo entre 5.
+// - En cualquier otro caso, debe mostrar el mismo número.
+
+// 10. Funciones
     

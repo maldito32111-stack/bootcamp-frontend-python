@@ -33,4 +33,18 @@ html {
 body {
     font-family: var(--fuente-primaria);
     background-color: var(--Gray-50);
+    color: var(--Gray-600);
 }
+.wrapper {
+    width: min(100% - 3rem, 1220px);
+
+    margin: 0 auto;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 2rem;
+    gap: 16rem;
+} 
