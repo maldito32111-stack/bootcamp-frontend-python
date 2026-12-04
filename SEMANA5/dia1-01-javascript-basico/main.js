@@ -280,3 +280,129 @@ while (j < 10) {
 
 // 10. Funciones
     
+console.log('FUNCIONES------')
+// 10. una función es un bloque de código que se puede reutilizar y ejecutar cuando sea necesario. Se define con la palabra clave `function`, seguida del nombre de la función, paréntesis y llaves.
+
+// entrada > logica > salida con el resultado
+
+function saludar() {
+   // logica de la funcion
+  console.log(`Hola a las funciones`)
+}
+
+console.log('hola')
+
+saludar() // invocando la funcion
+saludar() // invocando la funcion
+saludar() // invocando la funcion 
+
+// funciones con parametros
+
+function saludarConNombre(nombre) {
+  console.log(`Hola ` + nombre)
+}
+
+saludarConNombre('Luis')
+saludarConNombre()
+
+// funciones con parametros y retorno de valor
+
+function sumar(a, b) {
+  //return a + b   // devuelve el resultado de la suma de a y b
+  const suma = a + b
+
+  return suma
+}
+
+console.log(sumar(2, 3)) // 5
+
+function esPar(numero) {
+  if (numero % 2 === 0) {
+    return numero % 2 === 0     
+  }
+}
+
+  console.log(esPar(4))
+  console.log(esPar(7))
+
+   //ejercicios
+// 1. Crear una función que reciba un número y devuelva el doble de ese número por consola
+function doble(numero) {
+  return numero * 2
+}
+
+console.log(doble(8))
+console.log(doble(389))
+
+// 2. Crear una función que reciba dos números y devuelva el mayor por consola
+
+function encontrarElMayor(numero1, numero2) {
+  if (numero1 > numero2) {
+    return numero1
+  } else if (numero2 > numero1) {
+    return numero2
+  } else {
+    return "Los números son iguales"
+  }
+}
+
+console.log(encontrarElMayor(10, 20)) //20
+console.log(encontrarElMayor(78, 8))
+console.log(encontrarElMayor(66 > 66))
+// 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
+
+// metodos de cadenas de texto
+
+// Propiedad .length
+
+console.log("Hola".length) // 4
+
+// Acceder a caracteres, cada letra tiene una posición (empieza con 0)
+
+let miNombre = 'Victor'
+
+console.log(miNombre)
+console.log(miNombre[0])
+console.log(miNombre[1])
+console.log(miNombre[2])
+
+// Métodos importantes de las cadenas de texto
+
+console.log(miNombre.toLowerCase())
+console.log(miNombre.toUpperCase())
+console.log(miNombre.includes('to')) // true
+console.log(miNombre.includes('hola')) // false
+
+// TODO: EJERCICIOS
+
+// 1. Dado un string, crear una función llamada evaluarTexto que devuelva: "Largo" si tiene más de 10 caracteres y "Corto" si tiene 10 o menos.
+
+function evaluarTexto(texto) {
+  if (texto.length > 10) {
+    return "Largo"
+  } else {
+    return "Corto"
+  }
+}
+
+console.log(evaluarTexto("Hola mundo")) // Corto
+console.log(evaluarTexto("Jvascript me gusta mucho")) // Largo
+
+// 2. Dado un string, crear una función llamada invertirTexto que devuelve el texto invertido. Ej. hola -> aloh
+
+function invertirTextoV1(texto) {
+  return texto.split("").reverse().join("")
+}
+
+function invertirTextoV2(texto) {
+  let textoInvertido = ""
+
+  for (let i = texto.length - 1; i >= 0; i--) {
+    textoInvertido = textoInvertido + texto[i]
+  }
+
+  return textoInvertido
+}
+
+console.log(invertirTextoV2('hola')) // aloh
+console.log(invertirTextoV2('rodrigo')) // ogirdor
