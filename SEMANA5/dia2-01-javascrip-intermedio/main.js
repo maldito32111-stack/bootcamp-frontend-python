@@ -120,3 +120,141 @@ const nombreConTituloEspecial = lenguajes.map(function(lenguaje) {
 })
 
 console.log(nombreConTituloEspecial)
+
+// Método SORT, nos ayuda a ordenar un arreglo de elementos. Muta(cambia) el arreglo original. Usar toSorted() en lugar de sort como recomendación.
+
+// const ordenandoLenguajes = lenguajes.sort() // Sort muta(cambia) el arreglo original
+const ordenandoLenguajes = lenguajes.toSorted() // Sort muta(cambia) el arreglo original
+
+console.log(ordenandoLenguajes)
+console.log(lenguajes)
+
+// ⚠ CUIDADO con sort y los números
+const numeros = [10, 5, 80, 2, 30];
+
+numeros.sort()
+
+console.log(numeros) // [10, 2, 30, 5, 80] ????
+
+numeros.sort(function(a, b) {
+  // Si la resta es negativa a va antes que b
+  // Si la resta es positiva b va antes que a
+  // Si la resta da cero     mantiene su orden
+  // return a - b // Ordenamiento ascendente
+  return b - a // Ordenamiento descendente
+})
+
+console.log(numeros)
+
+// Método FOREACH, nos ayuda a recorrer un arreglo sin tener ningpun retorno de datos
+
+for (let index = 0; index < 10; index++) {
+  console.log(index)  
+}
+
+const miArreglo = []
+
+lenguajes.forEach(function(lenguaje) {
+  console.log('#', lenguaje)
+  miArreglo.push('El mejor: ' + lenguaje)
+})
+
+console.log(miArreglo)
+
+// Método REDUCE, nos ayuda a acumular(sumar) los valores de un arreglo
+
+const numeros2 = [3, 40, 102, 7, 50] // 202
+
+// Con un FOR
+
+let sumatoria = 0 // Acumulador
+
+for (let i = 0; i < numeros.length; i++) {
+  sumatoria = sumatoria + numeros2[i]
+}
+
+console.log(sumatoria)
+
+// Con reduce
+
+const sumatoriaConReduce = numeros2.reduce(function(acumulador, valorActual) {
+  return acumulador + valorActual
+}, 0)
+
+
+console.log(sumatoriaConReduce) // 202
+
+// OBJETOS, una forma de guardar información en pares de clave: valor
+
+// Un objeto sirve para agrupar datos relacionados en en solo lugar
+
+const miObjetoVacio = {}
+
+console.log(miObjetoVacio)
+
+const persona = {
+  nombre: 'Miguel',
+  edad: 28,
+  esProgramador: true,
+  "mi color favorito": 'azúl',
+  coloresFavoritos: ['rosado', 'rojo', 'verde']
+}
+
+// Leer campos(claves) de un objeto (notación de punto y la de corchete)
+
+console.log(persona)
+console.log(persona.nombre) // Miguel
+console.log(persona.edad) // 28
+console.log(persona.esProgramador) // true
+console.log(persona.coloresFavoritos) // ['rosado', 'rojo', 'verde']
+console.log(persona.coloresFavoritos[2]) // verde
+console.log(persona['mi color favorito']) // azúl
+console.log(persona.estadoCivil) // undefined
+
+persona.edad = 125
+console.log(persona)
+
+// Eliminar las propiedades de un objeto
+
+delete persona.esProgramador
+persona.coloresFavoritos = undefined
+
+console.log(persona)
+
+// Insertar una nueva propiedad a un objeto
+
+persona.platilloFavorito = 'Ceviche de conchas negras'
+persona['juegos favoritos'] = ['Crash Team Racing', 'Mario', 'Minecraft', 'GTA 6']
+
+console.log(persona)
+
+console.log(persona.suma(5, 9)) // 14
+
+// Encadenar funciones
+
+// Podemos encadenar metodos de arreglos por que cada uno devuelve un arreglo (map, filter, reduce)
+
+const alumnos = [
+  { nombre: 'Ana', nota: 15 },
+  { nombre: 'Luis', nota: 9 },
+  { nombre: 'Carla', nota: 18 },
+]
+
+// Traer solo los nombres de los alumnos y que tengan la nota mayor o igual a 14
+
+const nombres = alumnos
+  .filter(function(alumno) {
+    return alumno.nota >= 14
+  })
+  .map(function (alumno) {
+    return alumno.nombre
+  })
+  
+console.log(nombres) // ['Ana', 'Carla']
+
+// TODO: Devuelve una lista con los nombres de los alumnos con nota de 11 o más, en el mismo orden.
+
+const alumnos2 = [
+  { nombre: "Ana", nota: 15 },
+  { nombre: "Luis", nota: 9 },
+];
